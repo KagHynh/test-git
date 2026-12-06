@@ -1,0 +1,35 @@
+#line2:hover{
+    color: aqua;
+    transition: 1.5;
+   font-size: 10px;
+}
+.chuot:hover{
+    color: blue;
+
+}
+.chuot1:hover{
+    color: red;
+}
+ul:active{
+    color: blueviolet;
+}
+a.click:link{
+    color: green;
+  }
+a.click:visited{
+    color: brown;
+}
+.dungbam:link{
+    color: greenyellow;
+}
+.dungbam:visited{
+    font-size: 40px;
+}
+.div.elm:empty{
+    background-color: black;
+    width: 150px;
+    height: 130px;
+}
+h2:target{
+    background-color: beige ;
+}

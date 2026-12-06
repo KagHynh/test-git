@@ -1,0 +1,10 @@
+
+div,p{
+    color: red;
+}
+li.demo{
+    color: rgb(84, 30, 222);
+}   
+*{
+    background-color: rgb(165, 203, 163);
+}
